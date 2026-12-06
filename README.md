@@ -1,6 +1,6 @@
 # PCB-RAG: A Multimodal Retrieval-Augmented Agent for Power-Electronics PCB Analysis
 
-> Final-year project · [Your Name] · [University / Department] · [Supervisor] · December 2026
+> Minor - Degree project · Keshav Gupta · ELCE - 3rd · Supervisor - Mr. Piyush Agrawal · December 2026
 
 PCB-RAG takes a power-electronics design (a KiCad schematic or board file, a PCB photo, or a PDF) plus a text prompt, and returns a structured engineering report: **design type, electrical specifications, component table, faults and risks, applications, and the sources behind every claim**. Facts about parts come from datasheet passages retrieved with RAG and are tagged `[S1]`, `[S2]`, and so on. Anything the system cannot support is written as `not determined from the provided data`, and operational risks that are not backed by a rule or a datasheet are labelled `INFERENCE`.
 
