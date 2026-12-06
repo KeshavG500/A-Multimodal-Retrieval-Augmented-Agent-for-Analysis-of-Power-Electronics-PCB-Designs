@@ -143,7 +143,7 @@ app.build_ui().launch(share=True)      # public Gradio link while the cell runs
 
 ## Data, models and large files
 
-Large or copyrighted files are **not** committed. They live in the shared Drive folder: **[Drive link: add your link here]**
+Large or copyrighted files are **not** committed. They live in the shared Drive folder: **https://drive.google.com/drive/folders/1GIuay0c82ejUaOQ51ylzPEwiHapRQZi3?usp=sharing**
 
 | Item | What it is | Where it comes from |
 |---|---|---|
