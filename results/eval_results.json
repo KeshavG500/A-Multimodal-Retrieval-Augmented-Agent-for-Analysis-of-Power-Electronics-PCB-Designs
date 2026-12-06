@@ -1,0 +1,136 @@
+{
+  "run_date": "2026-12-06 17:22:49",
+  "parser_recall": {
+    "n_boards": 20,
+    "mean_precision": 0.995,
+    "mean_recall": 0.9822,
+    "mean_f1": 0.9884
+  },
+  "retrieval": {
+    "evaluated": 14,
+    "skipped_count": 1,
+    "skipped_parts": [
+      "LM358"
+    ],
+    "misses": [],
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0
+  },
+  "seeded_faults": {
+    "detected_rules": [
+      "Narrow power trace on net 'VIN_5V' (0.100 mm, IPC-2221 max ~0.45 A at 10C rise, 1.0 oz)",
+      "IC(s) present without any decoupling capacitors in BOM/schematic",
+      "Gate-driver / half-bridge stage may lack gate resistors or bootstrap components"
+    ],
+    "seeded_checks": {
+      "narrow_trace_VIN_5V": true,
+      "missing_decoupling_caps": true,
+      "missing_flyback_diode": false
+    },
+    "detection_rate": 0.6667,
+    "clean_false_alarms": 2
+  },
+  "e2e": {
+    "runs": [
+      {
+        "invalid": false,
+        "inline_citations": 6,
+        "not_determined_count": 6,
+        "inference_count": 6,
+        "latency_sec": 9.65,
+        "numeric_claims": 2,
+        "numeric_support_rate": 1.0,
+        "unsupported_claim_rate": 0.0,
+        "board": "Zychlix/Inverter32",
+        "use_rag": true
+      },
+      {
+        "invalid": false,
+        "inline_citations": 0,
+        "not_determined_count": 6,
+        "inference_count": 3,
+        "latency_sec": 2.95,
+        "numeric_claims": 0,
+        "numeric_support_rate": null,
+        "unsupported_claim_rate": null,
+        "board": "Zychlix/Inverter32",
+        "use_rag": false
+      },
+      {
+        "invalid": false,
+        "inline_citations": 8,
+        "not_determined_count": 4,
+        "inference_count": 4,
+        "latency_sec": 5.72,
+        "numeric_claims": 11,
+        "numeric_support_rate": 0.9091,
+        "unsupported_claim_rate": 0.0909,
+        "board": "Ahmed-H300/Carcotech",
+        "use_rag": true
+      },
+      {
+        "invalid": false,
+        "inline_citations": 0,
+        "not_determined_count": 10,
+        "inference_count": 7,
+        "latency_sec": 4.57,
+        "numeric_claims": 0,
+        "numeric_support_rate": null,
+        "unsupported_claim_rate": null,
+        "board": "Ahmed-H300/Carcotech",
+        "use_rag": false
+      },
+      {
+        "invalid": false,
+        "inline_citations": 4,
+        "not_determined_count": 7,
+        "inference_count": 4,
+        "latency_sec": 8.82,
+        "numeric_claims": 1,
+        "numeric_support_rate": 0.0,
+        "unsupported_claim_rate": 1.0,
+        "board": "retrobuiltRyan/M18-Battery-PCB-Clip",
+        "use_rag": true
+      },
+      {
+        "invalid": false,
+        "inline_citations": 0,
+        "not_determined_count": 8,
+        "inference_count": 1,
+        "latency_sec": 2.37,
+        "numeric_claims": 0,
+        "numeric_support_rate": null,
+        "unsupported_claim_rate": null,
+        "board": "retrobuiltRyan/M18-Battery-PCB-Clip",
+        "use_rag": false
+      }
+    ],
+    "summary": {
+      "rag_on": {
+        "valid_runs": 3,
+        "invalid_runs": 0,
+        "avg_inline_citations": 6.0,
+        "avg_not_determined": 5.67,
+        "avg_inference": 4.67,
+        "avg_latency_sec": 8.06,
+        "avg_numeric_support_rate": 0.6364,
+        "avg_unsupported_claim_rate": 0.3636
+      },
+      "rag_off": {
+        "valid_runs": 3,
+        "invalid_runs": 0,
+        "avg_inline_citations": 0.0,
+        "avg_not_determined": 8.0,
+        "avg_inference": 3.67,
+        "avg_latency_sec": 3.3,
+        "avg_numeric_support_rate": null,
+        "avg_unsupported_claim_rate": null
+      }
+    }
+  },
+  "yolo": {
+    "status": "ok",
+    "mAP50": 0.6008,
+    "mAP50_95": 0.3848
+  }
+}

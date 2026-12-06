@@ -1,0 +1,152 @@
+[
+  {
+    "part_number": "AMS1117",
+    "category": "linear_regulator",
+    "manufacturer": "UMW (Unionwell Microelectronics)",
+    "key_specs": "1A output current; 1.2V typical dropout voltage at 1A; fixed outputs: 1.2V, 1.5V, 1.8V, 2.5V, 3.3V, 5.0V; adjustable output; 1.5% output accuracy; thermal shutdown; current limiting",
+    "absolute_max": "Input supply voltage: 18V; maximum junction temperature: 150\u00b0C; storage temperature: -65\u00b0C to +150\u00b0C; lead temperature: 260\u00b0C (5 seconds); ESD tolerance: 2000V; power dissipation: internally limited",
+    "package": "SOT-223-3L, TO-252-2L, SOT-89-3L",
+    "typical_applications": "Laptop, palmtop, notebook computers, battery chargers, SCSI-II active terminators, cellular phones, cordless telephones, battery-powered systems, portable instrumentation, SMPS post-regulators",
+    "source_url": "https://share.google/43Bjinnq4UBwgKR9E"
+  },
+  {
+    "part_number": "L7805",
+    "category": "linear_regulator",
+    "manufacturer": "Texas Instruments (TI)",
+    "key_specs": "Output current up to 1.5A; fixed output voltages: 5V, 12V, 15V; input voltage up to 35V; output voltage tolerance \u00b12% (LM340A); dropout voltage 2V at 1A; internal current limiting; thermal shutdown; short-circuit protection; safe operating area protection",
+    "absolute_max": "Maximum input voltage: 35V; maximum junction temperature: 150\u00b0C; storage temperature: -65\u00b0C to +150\u00b0C; lead temperature: 300\u00b0C (TO-3, 10 sec); ESD rating: \u00b12000V; power dissipation: internally limited",
+    "package": "TO-3 (2-pin), SOT-223 (4-pin), TO-220 (3-pin), DDPAK/TO-263 (3-pin)",
+    "typical_applications": "Industrial power supplies, SMPS post-regulation, HVAC systems, AC inverters, test and measurement equipment, brushed and brushless DC motor drivers, solar energy string inverters",
+    "source_url": "/goto?url=CAESZgHEIkXXF8F11w_GuyqMB4AMvhE4zaxrMQPCDQEIB28O2u2wYq3x68rO6XA2EPdKKl_xUYPt1wp5SjheYjhjqSWye5U11rjI_lHmnSluLH4sAd_EF_XlDNYJHqD319QdWN3Gax6_tg"
+  },
+  {
+    "part_number": "LM2596",
+    "category": "buck_regulator",
+    "manufacturer": "Texas Instruments (Second-source: onsemi)",
+    "key_specs": "4.5V\u201340V Input, 1.2V\u201337V Adjustable Output, 3A Output Current, 150kHz Switching Frequency, Buck Converter, Thermal Shutdown, Current Limit Protection, TO-220/TO-263 Package",
+    "absolute_max": "Max Supply Voltage: 45 V\nON/OFF Pin Voltage: -0.3 V to +25 V\nMax Junction Temp: 150 \u00b0C",
+    "package": "5-pin TO-220 (Through-Hole), 5-pin TO-263 / D2PAK (SMD)",
+    "typical_applications": "High-efficiency step-down regulators, on-card switching regulators, linear regulator pre-regulators, positive-to-negative (inverting) converters, appliances, battery chargers",
+    "source_url": "https://www.ti.com/lit/ds/symlink/lm2596.pdf"
+  },
+  {
+    "part_number": "TPS5430",
+    "category": "buck_regulator",
+    "manufacturer": "Texas Instruments",
+    "key_specs": "5.5V\u201336V Input, 3A Continuous Output Current (4A Peak), Adjustable Output from 1.22V, 500kHz Switching Frequency, Up to 95% Efficiency, 100m\u03a9 Integrated MOSFET, Internal Compensation, Overcurrent and Overvoltage Protection, Thermal Shutdown",
+    "absolute_max": "VIN: 40V, ENA: 7V, VSENSE: 3V, BOOT-to-PH: 6V, Operating Junction Temperature: \u221240\u00b0C to 150\u00b0C (absolute maximum)",
+    "package": "8-Pin HSOIC (DDA) with Exposed Thermal Pad / PowerPAD",
+    "typical_applications": "Set-Top Boxes, DVD Players, LCD Displays, Industrial Power Supplies, Car Audio, Battery Chargers, High-Power LED Supplies, 12V/24V Distributed Power Systems",
+    "source_url": "https://www.ti.com/lit/ds/symlink/tps5430.pdf"
+  },
+  {
+    "part_number": "L293D",
+    "category": "motor_driver",
+    "manufacturer": "STMicroelectronics",
+    "key_specs": "Four-channel push-pull driver; 600mA continuous output current per channel; 1.2A peak output current (100\u00b5s, non-repetitive); operating frequency up to 5kHz; enable inputs; internal clamp diodes; overtemperature protection; logic supply 4.5V\u201336V",
+    "absolute_max": "Supply voltage (VS): 36V; Logic supply (VSS): 36V; Input voltage: 7V; Enable voltage: 7V; Peak output current: 1.2A (100\u00b5s, non-repetitive); Total power dissipation: 4W; Operating/storage junction temperature: -40\u00b0C to 150\u00b0C",
+    "package": "L293D: 16-pin PowerDIP; L293DD: 20-pin SO surface-mount",
+    "typical_applications": "DC motor control, stepper motor control, relay and solenoid driving, inductive load driving, switching power transistor driving",
+    "source_url": "https://www.st.com/resource/en/datasheet/l293d.pdf?utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "L298N",
+    "category": "motor_driver",
+    "manufacturer": "STMicroelectronics",
+    "key_specs": "Operating voltage: 46 V; Total DC current: 4 A; Low saturation voltage; Overtemperature protection; TTL-compatible inputs",
+    "absolute_max": "Supply voltage: 50 V; Logic supply: 7 V; DC output current: 2 A per channel; Peak output current: 3 A per channel (100 ms); Total power dissipation: 25 W",
+    "package": "Multiwatt-15",
+    "typical_applications": "Dual brushed DC motors; Bipolar stepper motors; Relay and solenoid driving",
+    "source_url": "https://www.st.com/resource/en/datasheet/l298.pdf?utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "ULN2003A",
+    "category": "motor_driver",
+    "manufacturer": "Texas Instruments (TI)",
+    "key_specs": "7 NPN Darlington pairs; 500 mA collector current per channel; 50 V high-voltage outputs; Built-in clamp diodes; TTL/CMOS compatible inputs; Open-collector outputs",
+    "absolute_max": "Collector-emitter voltage: 50 V; Peak collector current: 500 mA per channel; Input voltage: 30 V; Total emitter-terminal current: 2.5 A; Maximum junction temperature: 150\u00b0C",
+    "package": "SOIC-16, PDIP-16, SOP-16, TSSOP-16, SOT-16",
+    "typical_applications": "Relay drivers; Stepper motor drivers; DC brushed motor drivers; Lamp drivers; LED displays; Line drivers; Logic buffers",
+    "source_url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf?utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "TB6612FNG",
+    "category": "motor_driver",
+    "manufacturer": "Toshiba",
+    "key_specs": "Dual DC motor control; Motor supply: 4.5\u201313.5 V (recommended); Logic supply: 2.7\u20135.5 V; Output current: 1.2 A average per channel; Peak current: 3.2 A; PWM frequency: up to 100 kHz; Built-in thermal shutdown and undervoltage detection; CW, CCW, short brake and stop modes",
+    "absolute_max": "Motor supply voltage: 15 V; Logic supply voltage: 6 V; Input voltage: \u20130.2 to 6 V; Output voltage: 15 V; Peak output current: 3.2 A (single pulse); Operating temperature: \u201320\u00b0C to 85\u00b0C; Storage temperature: \u201355\u00b0C to 150\u00b0C",
+    "package": "SSOP-24",
+    "typical_applications": "Dual brushed DC motors; Robotics; Motor control systems; Embedded systems; Small motorized devices",
+    "source_url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=10660&utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "2N7002",
+    "category": "mosfet",
+    "manufacturer": "Nexperia",
+    "key_specs": "Drain-source voltage: 60 V; continuous drain current: 300 mA; typical RDS(on): 2.8 \u03a9 (max 5 \u03a9) at VGS = 10 V; gate threshold voltage: 1\u20132.5 V; low input capacitance: 31 pF; fast switching; logic-level gate operation at 4.5 V",
+    "absolute_max": "VDS: 60 V; VGS: \u00b130 V; peak VGS: +40/\u221240 V (pulsed); continuous ID: 300 mA at Tsp = 25\u00b0C (190 mA at 100\u00b0C); peak ID: 1.2 A (pulse \u226410 \u03bcs); total power dissipation: 0.83 W; junction temperature: \u221265\u00b0C to 150\u00b0C",
+    "package": "SOT-23 (TO-236AB), 3-pin",
+    "typical_applications": "Switching circuits, load switching, signal switching, low-current motor control, relay drivers, battery-powered circuits, logic-level interfacing",
+    "source_url": "/goto?url=CAESdgHEIkXXhzgobFtZGO6YOe4_F-sYSr6bJ0QNByW-FR4r-XJ0FgVVis9vrIk_p0W-o2ABVzsXz9PnlD6yL6rfhAgGoYPZVISqjjHcGuD94Qw2qiaauw380IdEiHtcPCDGbs5ngYYEehoekisyjT0nJLsMu_TRtBI"
+  },
+  {
+    "part_number": "AO3401A",
+    "category": "mosfet",
+    "manufacturer": "Alpha & Omega Semiconductor (AOS)",
+    "key_specs": "Drain-source voltage: \u221230 V; continuous drain current: \u22124.0 A at VGS = \u221210 V; RDS(on): 50 m\u03a9 max at VGS = \u221210 V, 60 m\u03a9 max at \u22124.5 V, 85 m\u03a9 max at \u22122.5 V; gate threshold voltage: \u22120.5 to \u22121.3 V; low gate charge: 14 nC at 10 V; low-voltage gate drive down to 2.5 V",
+    "absolute_max": "VDS: \u221230 V; VGS: \u00b112 V; pulsed drain current: \u221227 A; continuous drain current: \u22124.0 A at TA = 25\u00b0C, \u22123.2 A at TA = 70\u00b0C; power dissipation: 0.9 W (short duration, \u226410 s); junction/storage temperature: \u221255\u00b0C to 150\u00b0C",
+    "package": "SOT-23, 3-pin",
+    "typical_applications": "High-side load switching, battery-powered circuits, power management, DC-DC converters, reverse-polarity protection, portable electronic devices",
+    "source_url": "https://www.aosmd.com/res/data_sheets/AO3401A.pdf?utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "IRF540N",
+    "category": "mosfet",
+    "manufacturer": "Fairchild Semiconductor (now onsemi)",
+    "key_specs": "Drain-source voltage: 100 V; continuous drain current: 33 A at TC = 25\u00b0C; RDS(on): 0.040 \u03a9 max (0.033 \u03a9 typical) at VGS = 10 V; gate threshold voltage: 2\u20134 V; total gate charge: 66 nC typical, 79 nC max; power dissipation: 120 W; avalanche-rated",
+    "absolute_max": "VDS: 100 V; VGS: \u00b120 V; continuous ID: 33 A at TC = 25\u00b0C, 23 A at TC = 100\u00b0C; pulsed drain current: 33 A (per datasheet rating); power dissipation: 120 W at TC = 25\u00b0C; junction/storage temperature: \u221255\u00b0C to 175\u00b0C TO-220AB,",
+    "package": "TO-220AB, 3-pin",
+    "typical_applications": "Power switching, DC motor control, power supplies, DC-DC converters, battery chargers, inverter circuits, industrial switching applications",
+    "source_url": "https://share.google/ZhoEVZjwGNftaxUyb"
+  },
+  {
+    "part_number": "IR2110",
+    "category": "gate_driver",
+    "manufacturer": "Infineon Technologies (formerly International Rectifier)",
+    "key_specs": "High-voltage, high-speed MOSFET/IGBT driver; floating high-side channel; voltage offset up to 500 V (IR2110) / 600 V (IR2113); gate-drive supply 10\u201320 V; separate logic supply 3.3\u201320 V; 2 A source/sink pulsed output current (typical); 120 ns turn-on and 94 ns turn-off propagation delay (typical); undervoltage lockout; 3.3 V logic compatible; matched propagation delay",
+    "absolute_max": "VB: 525 V (IR2110) / 625 V (IR2113); VS offset: 500 V / 600 V; VCC: 25 V; VDD: VSS + 25 V; logic input: VSS \u2212 0.3 V to VDD + 0.3 V; peak output source/sink current: 2.5 A typical pulsed (PW \u2264 10 \u00b5s); power dissipation: 1.6 W (PDIP) / 1.25 W (SOIC); junction temperature: 150\u00b0C",
+    "package": "14-pin PDIP (IR2110/IR2113); 16-pin wide-body SOIC (IR2110S/IR2113S)",
+    "typical_applications": "",
+    "source_url": "https://share.google/OfALscRblDLE979Vx"
+  },
+  {
+    "part_number": "1N5822",
+    "category": "diode",
+    "manufacturer": "Vishay General Semiconductor",
+    "key_specs": "Average forward current: 3 A; repetitive peak reverse voltage: 20 V (1N5820), 30 V (1N5821), 40 V (1N5822); maximum forward voltage: 0.475 V / 0.500 V / 0.525 V respectively; maximum reverse current: 2 mA; forward surge current: 80 A; low forward voltage drop; fast switching; single diode",
+    "absolute_max": "VRRM: 20 V / 30 V / 40 V; VRSM: 24 V / 36 V / 48 V; IF(AV): 3 A; IFSM: 80 A (8.3 ms, single half-sine wave); operating junction/storage temperature: \u221265 to +125\u00b0C",
+    "package": "DO-201AD, axial through-hole, 2-pin",
+    "typical_applications": "Low-voltage high-frequency inverters, freewheeling circuits, DC-DC converters, reverse-polarity protection, power rectification",
+    "source_url": "https://www.vishay.com/docs/88526/1n5820.pdf?utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "1N4007",
+    "category": "diode",
+    "manufacturer": "Vishay General Semiconductor",
+    "key_specs": "Average forward current: 1 A; repetitive peak reverse voltage: 50 V / 100 V / 200 V / 400 V / 600 V / 800 V / 1000 V respectively; maximum forward voltage: 1.1 V at 1 A; maximum reverse leakage current: 5 \u00b5A at 25\u00b0C; forward surge current: 30 A (8.3 ms); single diode; low forward voltage drop and leakage current",
+    "absolute_max": "VRRM: 50\u20131000 V (variant-dependent); VRMS: 35 / 70 / 140 / 280 / 420 / 560 / 700 V; VDC: 50\u20131000 V; IF(AV): 1 A at specified lead length and ambient conditions; IFSM: 30 A (8.3 ms single half-sine wave); junction/storage temperature: \u221250 to +150\u00b0C",
+    "package": "DO-41 (DO-204AL), axial through-hole, 2-pin",
+    "typical_applications": "General-purpose power rectification, power supplies, inverters, converters, freewheeling circuits",
+    "source_url": "https://www.vishay.com/docs/88503/1n4001.pdf?utm_source=chatgpt.com"
+  },
+  {
+    "part_number": "LM358",
+    "category": "opamp",
+    "manufacturer": "onsemi",
+    "key_specs": "Dual internally compensated op-amps; single-supply operation: 3\u201332 V; split-supply operation: \u00b11.5\u2013\u00b116 V; common-mode input range includes ground/negative supply; low input bias current; typical input offset voltage: 2 mV; typical open-loop voltage gain: 100 V/mV (100 dB); typical output source current: 40 mA; typical output sink current: 20 mA; short-circuit protected outputs; low power consumption",
+    "absolute_max": "Supply voltage: 32 V single supply or \u00b116 V split supply; differential input voltage: \u00b132 V; input common-mode voltage: \u22120.3 to 32 V; continuous output short-circuit duration (subject to thermal limits); junction temperature: 150\u00b0C; storage temperature: \u221265 to +150\u00b0C",
+    "package": "PDIP-8, SOIC-8, Micro8 (variant-dependent)",
+    "typical_applications": "Signal amplification, sensor interfaces, active filters, voltage followers, comparators with hysteresis, oscillators, signal conditioning, voltage reference circuits",
+    "source_url": "https://www.onsemi.com/pdf/datasheet/lm358-d.pdf?utm_source=chatgpt.com"
+  }
+]

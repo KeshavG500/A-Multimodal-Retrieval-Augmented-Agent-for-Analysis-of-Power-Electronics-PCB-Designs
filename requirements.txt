@@ -1,0 +1,13 @@
+chromadb==1.5.9
+google-genai==3.7.0
+gradio==6.32.0
+kiutils==1.4.8
+langgraph-checkpoint==4.3.2
+langgraph-prebuilt==1.1.3
+langgraph==1.2.24
+pillow==11.3.0
+pydantic==2.14.4
+pymupdf==2.2
+python-dotenv==1.2.4
+sentence-transformers==5.7.0
+ultralytics==8.4.228
